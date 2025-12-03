@@ -1,0 +1,59 @@
+<html>
+ <head> <title>U02KN24SOO16 </title> 
+  <style>
+
+     body{
+      background-color:pink;
+      }
+    label
+    {
+     display:inline-block;
+     margin-left:500px;
+     margin-right:50px;
+     text-align:left;
+     width:200px;
+    }
+  
+  h1{    
+   color:blue;
+   text-align:center;
+   margin-bottom:20px;
+   padding:10px;
+ }
+#btn{
+     position:absolute;
+     top:600px;
+     left:700px; 
+    }    
+  </style>
+  </head>
+ <body>
+  <h1> Register here!! </h1>
+ <form action="login.html" method="GET">
+ <label>Enter first name:</label>
+ <input type="text" name="i1"><br><br>
+ <label>Enter middle name:</label>
+ <input type="text" name="i2"><br><br>
+ <label>Enter last name:</label>
+ <input type="text" name="i3"><br><br>
+  <label>Enter DOB:</label>
+ <input type="datetime-local" name="i4"><br><br>
+ <label>Enter password:</label>
+ <input type="password" name="i5"><br><br>
+ <label>Enter email:</label>
+ <input type="email" name="i6"><br><br>
+<label>select Gender:</label>
+ <input type="radio" name="g">male</input>
+<input type="radio" name="g">female </input>
+<input type="radio" name="g">others</input><br><br>
+ <label>select state:</label>
+<select>
+ <option> karnataka </option>
+ <option> Goa </option>
+ <option> Bihar </option>
+ <option> kerala </option>
+</select><br><br>
+<input type="submit" value="sign up" id="btn">
+</form>
+</body>
+</html>
